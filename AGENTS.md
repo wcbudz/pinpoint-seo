@@ -16,22 +16,24 @@ All skills are **host-agnostic** — they work the same on every supported agent
 
 ---
 
-## The pain-point SEO loop
+## The pain-point SEO + GEO loop
 
-The four skills form a loop. Run them in order for a new program; jump in anywhere for a one-off.
+The skills form a loop. Run them in order for a new program; jump in anywhere for a one-off. `geo-strategy` layers AI-answer-engine visibility on top of the same BOFU foundation.
 
 | Intent | Skill | Path |
 |---|---|---|
 | Find customer pain points from reviews/tickets/calls/communities; voice-of-customer research; "what do my buyers search"; kick off a pain-point program | `pain-point-discovery` | `skills/pain-point-discovery/SKILL.md` |
 | Turn pain points into prioritized BOFU keywords (category, comparison, alternatives, best-of, use-case); rank by intent not volume | `bofu-keyword-mapping` | `skills/bofu-keyword-mapping/SKILL.md` |
 | Write a conversion-first content brief or draft (comparison / alternatives / best-of / category / use-case page); GEO-ready | `content-brief` | `skills/content-brief/SKILL.md` |
+| Build a prioritized GEO plan; "get cited by AI", "rank in ChatGPT/Perplexity/AI Overviews", GEO topic map, citation outreach, AI SEO strategy | `geo-strategy` | `skills/geo-strategy/SKILL.md` |
 | Measure pages by leads/signups (GSC + GA4); "which pages convert"; "is my SEO driving revenue"; traffic-but-no-conversions | `conversion-tracking` | `skills/conversion-tracking/SKILL.md` |
 
 ---
 
 ## Shared context (read before running any skill)
 
-- `shared/pain-point-method.md` — the strategy: pain-point SEO, the six BOFU keyword categories, Business Potential scoring, measurement-by-conversion, and GEO. **The heart of the toolkit.**
+- `shared/pain-point-method.md` — the strategy: pain-point SEO, the six BOFU keyword categories, Business Potential scoring, and measurement-by-conversion. **The heart of the toolkit.**
+- `shared/geo-method.md` — the GEO strategy: the GEO Priorities Pyramid, the GEO Topic Map, grounding, "Mirage Content", citation outreach, and honest topic-level measurement. Read before any GEO work.
 - `shared/preamble.md` — script discovery + Google Search Console / GA4 auth.
 - `shared/business-context.md` — the cached business/ICP/competitor/conversion profile every skill reuses.
 

@@ -1,27 +1,39 @@
-# GEO Checklist — Making Pain-Point Pages Citation-Ready
+# GEO Checklist — Making a Pain-Point Page Citation-Ready
 
-Pain-point queries ("[X] vs [Y]", "best [category] for [segment]", "alternatives to [X]", "how to [job]") are exactly what ChatGPT, Claude, Perplexity, Gemini, and Google AI Overviews answer for problem-aware buyers. Getting cited there is the same job as pain-point SEO on a different surface. Apply this checklist to every brief and draft.
+For the full strategy, read `shared/geo-method.md`. This checklist is the page-level slice: what to get right on an individual owned page so it earns AI citations. It follows the **GEO Priorities Pyramid** — the levers that matter are Tier 1 (this page ranks and is genuinely specific), not Tier 3 on-site formatting.
+
+## First, the thing that actually matters
+
+**A page earns AI citations mainly by ranking in Google for a BOFU query and being specific enough that an LLM has something concrete to recommend.** LLMs ground their answers in web search; ~77–82% of top Google rankings become AI mentions. So the #1 GEO job of this brief is the same as its SEO job: rank a bottom-of-funnel page that a real buyer (and a real LLM) finds decisive. Everything below serves that.
+
+## Tier 1 — Substance (this is where GEO is won)
+
+- [ ] **Targets a BOFU query.** Comparison / alternatives / best-of / category / use-case — never top-of-funnel. TOFU pages get no citation and no click.
+- [ ] **Sales-depth, not intro-depth.** Written at the depth of a real sales conversation: specific features, screenshots, concrete scenarios, real pricing, ideal *and* non-ideal customers. Beginner-level fluff gives an LLM nothing to recommend.
+- [ ] **Ruthless specificity.** State exactly *who* it's for, *what* problem it solves, and *why it's different*. Specific = recommendable; generic = invisible.
+- [ ] **Honest differentiation and fit.** Where the product wins, where it doesn't. Balanced, evidence-backed positioning gets cited more, not less.
+- [ ] **Proof / case studies.** Include a real customer story where relevant — LLMs map "your product solved X for this customer" onto a prospect asking about X.
+- [ ] **Interview-sourced specifics.** The differentiating details should come from sales/support/product/founders, not invented. (See anti-Mirage below.)
 
 ## The one hard rule
 
-**Never fabricate.** No invented statistics, quotes, reviews, or citations to game an engine. Engines now train against manipulation, it's an FTC §5 / YMYL liability, and one fact-check destroys the brand. Find the *real* evidence and structure it well — that captures the vast majority of the citation lift with none of the risk.
+**Never fabricate.** No invented statistics, quotes, reviews, or citations to game an engine. It's an FTC/YMYL liability, engines train against manipulation, and one fact-check destroys the brand. Find the *real* evidence and present it clearly. Flag every unverified claim `[VERIFY]`.
 
-## Structural signals (do these)
+## Anti-pattern: "Mirage Content"
 
-- [ ] **Lead with the answer.** Each major section opens with a self-contained sentence that directly answers the query ("For small restaurants, X is the better fit because…"), then supports it. Engines extract clean, standalone claims.
-- [ ] **Verdict up front.** State the recommendation near the top, not only at the end.
-- [ ] **Comparison table** with explicit criteria for any vs / alternatives / best-of page. Tables are highly extractable.
-- [ ] **Explicit "best for X" labels.** Say plainly who each option suits — that's what an AI answer repeats.
-- [ ] **Real numbers with sources.** Pricing, limits, quantifiable differences — cited to a real source (product docs, verified reviews, first-party data).
-- [ ] **Balanced pros and cons.** AI answers synthesize both. Honestly stating limitations increases citation rate and trust; hiding them reads as marketing and gets skipped.
-- [ ] **FAQ block** answering the adjacent questions engines synthesize (cheaper? easier? best for [segment]? how to switch?).
-- [ ] **Clear entities.** Name the products, categories, and segments explicitly and consistently so engines resolve who/what the page is about.
-- [ ] **Skimmable structure.** Descriptive H2/H3s that mirror the questions being asked; short paragraphs; lists where appropriate.
+Generic, AI-generated, undifferentiated pages that look like coverage but read like every competitor. They don't rank, don't get cited, and dilute the site. The fix is fewer pages with real, specific, interview-sourced substance — not more volume.
 
-## Anti-patterns (don't do these)
+## Tier 3 — On-site formatting (optional, low-impact — do NOT over-invest)
 
-- ✗ Fabricated or unverifiable stats/quotes/citations.
-- ✗ Keyword stuffing — actively hurts in generative retrieval.
-- ✗ Burying the verdict under 1,500 words of preamble.
-- ✗ One-sided "everything is great about us" comparisons — low citation, easy to debunk.
-- ✗ Vague claims with no entity or number an engine can lift.
+These help human readers and *may* marginally aid comprehension, but G&C's testing shows they do **not** create AI visibility on their own. Do them only if cheap and reader-useful; never treat them as the GEO strategy, and never let them substitute for substance or ranking:
+
+- [ ] Clear structure and descriptive headings that mirror how buyers phrase the question (because it helps readers and skimmers — not because "question headings" are a ranking trick).
+- [ ] A comparison table on vs / alternatives / best-of pages (genuinely useful for buyers *and* extractable).
+- [ ] A short, natural FAQ **only where it answers real buyer questions** — not a forced block stuffed for engines.
+- [ ] Lead sections with a clear, direct answer sentence, then support it (good writing that also happens to be extractable).
+
+**Explicitly not worth it as "GEO tactics":** llms.txt, rewriting every heading as a question, schema markup "for AI," padding word count. No evidence major engines reward these.
+
+## Tier 2 — Off-page (planned elsewhere)
+
+Getting cited on the industry domains LLMs reference for this topic is a real lever, but it's off-page work — planned in [geo-strategy](../../geo-strategy/SKILL.md) (citation outreach), not in this page's brief.

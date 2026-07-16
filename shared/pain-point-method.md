@@ -81,16 +81,13 @@ A page that gets 200 visits and 12 demo requests is a win. A page that gets 20,0
 
 ## GEO for pain points (Generative Engine Optimization)
 
-Pain-point queries are *exactly* the queries AI answer engines (ChatGPT, Claude, Perplexity, Gemini, Google AI Overviews) field for problem-aware users: "what's the best X for Y", "X vs Y", "alternatives to X", "how do I solve [problem]". Getting cited in those answers is the same job as pain-point SEO, aimed at a different surface.
+Pain-point queries are *exactly* the queries AI answer engines (ChatGPT, Claude, Perplexity, Gemini, Google AI Overviews) field for problem-aware buyers: "best X for Y", "X vs Y", "alternatives to X", "how do I solve [problem]". Getting recommended in those answers is the same job as pain-point SEO, aimed at a different surface — which is why GEO targets the same six BOFU categories above.
 
-GEO principles Pinpoint follows (and the guardrail):
+The key mechanism: **LLMs ground their answers in web search, so AI visibility is mostly downstream of ranking the right BOFU owned content** (~77–82% of top Google rankings become AI mentions). The levers, in priority order, are: (1) rank sales-depth owned BOFU content, (2) earn off-site citations on the domains LLMs reference, (3) — optionally and marginally — on-site formatting. On-page "AI hacks" (llms.txt, question headings, schema-for-AI) do **not** create visibility on their own.
 
-- **Answer the comparison/alternative/best question directly and early** — AI engines extract the clearest, best-structured answer. Lead with a crisp verdict, then support it.
-- **Make claims extractable** — self-contained sentences, tables for comparisons, explicit criteria for "best" lists, real numbers with sources.
-- **Ground every claim in real evidence** — never fabricate stats, quotes, or citations to game an engine. It's an FTC/YMYL liability, engines now train against it, and one fact-check destroys the brand. Find the real evidence and structure it well; that captures the vast majority of the citation lift with none of the risk.
-- **Cover the objection surface** — AI answers synthesize pros *and* cons. Address limitations honestly; balanced content gets cited more, not less.
+The guardrail is unchanged: **never fabricate** stats, quotes, or citations to game an engine — it's an FTC/YMYL liability, engines train against it, and one fact-check destroys the brand.
 
-Every content brief Pinpoint produces should be dual-purpose: built to rank in classic search *and* to be cited by generative engines, because pain-point buyers increasingly start in both places.
+> The full GEO framework — the GEO Priorities Pyramid, the GEO Topic Map, "Mirage Content", citation outreach, and honest topic-level measurement — lives in **`shared/geo-method.md`**. The `geo-strategy` skill builds the plan; the `content-brief` GEO checklist covers the page level.
 
 ---
 
