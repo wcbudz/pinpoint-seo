@@ -35,9 +35,9 @@ This is the craft. The rules:
 
 - **Expertise, not "Google research."** The writer must have real expertise or tap yours via interviews (product, sales, support, founders). Secondary-research writing produces **Mirage Content** — high-level, elementary fluff that doesn't impress a buyer and doesn't convert.
 - **Skip the basics for BOFU readers.** Don't explain "What is X?" to someone with established purchase intent. Meet the reader at their sophistication level.
-- **Lead with the pain point.** Open on the specific problem the searcher has — immediate relevance, and it grabs your ideal buyer early. Communicate positioning up front.
+- **Lead with the pain point.** Open on the specific problem the searcher has — immediate relevance, and it grabs your ideal buyer early. Communicate positioning up front. (See *Writing the introduction* below for the intro formula.)
 - **Weave the product in as demonstration.** Feature the product naturally by having it *demonstrate the concepts you're teaching* — the pain point is the narrative frame, the product is how the job gets done. Not a bolt-on CTA; woven through.
-- **The Detail Principle / Specificity Strategy.** Specificity is what makes content genuinely good. Support every claim with concrete examples, real data, screenshots, and precise detail. Generic = forgettable and unrankable; specific = credible and citable.
+- **The Detail Principle / Specificity Strategy.** Specificity is what makes content genuinely good. Support every claim with concrete examples, real data, screenshots, and precise detail. Generic = forgettable and unrankable; specific = credible and citable. (See *Applying the Detail Principle* below for how.)
 - **Originality Nuggets.** Include unique insights, first-hand data, or approaches competitors don't have. These differentiate the piece and give it something to be cited for.
 - **Positioning throughout.** Make it clear what the product is — and isn't — right for, so the right readers self-qualify.
 - **Close with pain + positioning + a clear CTA.** Reiterate the problem, reinforce the unique value, then present one clear call-to-action toward the product.
@@ -51,12 +51,44 @@ This is the craft. The rules:
 
 ---
 
+## Writing the introduction — the Specificity Strategy
+
+Most intros fail because they're "high-school-paper" openings — generic, obvious statements that insult the reader's intelligence ("Most growing businesses will need a CRM") or over-rhetorical questions the reader already knows the answer to (the "scammy late-night-TV-ad" question). A bad intro signals *the author doesn't know you and doesn't really care* — which kills trust and, with it, the conversion. A good intro proves in the first lines that you understand this specific reader and their specific problem, so they feel understood and read on (and opt in / request a demo).
+
+Write every intro with this four-step method:
+
+1. **Name the reader.** Who lands on this — their role, situation, sophistication? (Pull from the ICP + pain-point inventory.)
+2. **Know how they arrived.** Search vs. social changes what they already know and what they need first. A BOFU searcher arrives problem-aware — don't re-explain their problem to them at a beginner level.
+3. **Find the specificity or originality** — the hard part. What can you say in the opener that's specific, contrarian, or original enough that only someone who *gets* this reader could have written it?
+4. **Open on that.** Pick one or two angles of specificity/originality and lead with them — a contrarian view, a precise problem you promise to solve, a real scenario. Get to the heart of the matter fast; cut the throat-clearing.
+
+Intro do's: contrarian or unique angle immediately · a specific problem-to-be-solved promise · language that shows you know their world. Intro don'ts: generic truisms · empty rhetorical questions · filler that delays the point.
+
+## Applying the Detail Principle — depth that ranks and gets linked
+
+> "Good blog posts have unique details to back up claims. Bad blog posts just make claim after claim." The best articles are good not because of the claims but because of the **details that prove, explain, or add color to them.** This matters more than any writing-mechanics tip — typo-checking and plugins are irrelevant if the piece isn't memorable.
+
+Apply it in two places:
+
+- **Details behind every claim.** After each assertion, answer the reader's implicit next question with granular detail — *why* it's true, *how* to do it, a real example/case study, real data, a contrarian take, or a unique insight. Don't state "measure conversions"; say *which* conversions, with *which* tool, using *what* attribution method and *what* definition. The anti-pattern is **filler**: restating the same claim in different words ("Measuring conversions is important. If you're serious, you must measure conversions.") — it adds nothing. Every sentence must add information.
+- **Details behind every pain point.** Don't just name the problem — paint the specific scenario, the behavior, and the consequence. A vivid, personalized scenario builds more connection than a percentage stat.
+
+Two rules that make this real:
+
+- **Advanced-vs-beginner is a *topic* decision, not a *writing* decision.** Choose advanced, pain-point topics — but then write them with heavy detail. Detail is what signals advanced knowledge; it never means "write for beginners."
+- **If you can't supply the detail behind a claim, you don't understand it well enough to write it.** Get the detail from a subject-matter expert used as the *conceptual voice behind the whole piece* (not just a pull-quote) — ask follow-up questions until you have the layered specifics. For Pinpoint that means the business's real product docs, data, and VoC; where those don't exist, flag `[VERIFY]` rather than inventing detail.
+
+**Layered (pyramidal) detail** is the structure that convinces: make a claim → explain the underlying problem → give a specific real example → dissect that example further. Expanding from claim to framework to concrete instance is what makes an argument land — and what earns links and citations.
+
 ## Named principles (use this vocabulary)
 
 - **Pain Point SEO** — target BOFU keywords tied to real customer pain; convert, don't just attract.
 - **Customer-Content Fit** — thoroughly understand the customer's needs relative to your solution so the argument actually converts.
-- **The Specificity Strategy / The Detail Principle** — concrete detail, examples, and data are what make content good.
+- **The Specificity Strategy** — prove you understand *this* reader; open (and write) with specific/original angles, not generic truisms.
+- **The Detail Principle** — every claim earns its place with a supporting detail (why/how/example/data); the details, not the claims, are what make a piece good.
 - **Originality Nuggets** — unique insight/data competitors lack.
+- **Filler sentences** — cutesy rephrasing that restates a claim without adding information. The sentence-level version of Mirage Content; cut it.
+- **Advanced = topic, not writing** — pick advanced pain-point topics, then write them with heavy detail. Detail signals advanced knowledge; it is never "beginner."
 - **Mirage Content** — generic, elementary, secondary-research fluff. The thing we never ship. (Same failure mode called out for GEO in `geo-method.md`.)
 
 ---

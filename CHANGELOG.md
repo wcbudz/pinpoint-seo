@@ -2,6 +2,15 @@
 
 All notable changes to Pinpoint are documented here. Versioning is semantic-ish: patch for skill fixes/additions, minor for meaningful capability jumps, major for breaking skill API changes. Keep `VERSION`, `.claude-plugin/plugin.json`, and `.claude-plugin/marketplace.json` in lockstep.
 
+## [0.4.1] — Deeper writing craft
+
+Enriches `content-writer` and `shared/writing-principles.md` with two more Grow & Convert methods:
+
+- **Writing the introduction (the Specificity Strategy)** — a four-step intro method (name the reader → know how they arrived → find the specific/original angle → open on it) plus the psychology of why generic, high-school-paper intros destroy trust and conversion.
+- **Applying the Detail Principle** — the mechanics of depth: a supporting detail behind every claim (why/how/example/data), specific pain-point scenarios over stats, layered/pyramidal detail, cutting filler sentences, "advanced is a topic choice not a writing choice," and "if you can't supply the detail you don't understand the claim."
+
+The `content-writer` draft step and self-edit checklist now enforce an intro test and a filler test. No new skill; refinement of the existing writer.
+
 ## [0.4.0] — Content writer
 
 Adds a dedicated article-writing skill, faithful to Grow & Convert's SEO content-writing method — turning briefs and keywords into finished articles that rank *and* convert.

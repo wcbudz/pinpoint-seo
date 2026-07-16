@@ -67,10 +67,10 @@ Confirm the angle + outline with the user before drafting a long piece (skip con
 
 Write to `shared/writing-principles.md` Step 4. Non-negotiables:
 
-- **Lead with the pain point** in the reader's own language (use the verbatim phrasings from the pain-point inventory where you have them). Establish positioning early.
-- **Skip the basics** — no "What is X?" for BOFU readers with purchase intent.
+- **Write the intro with the Specificity Strategy** (`writing-principles.md` → *Writing the introduction*): name the reader, know how they arrived, find the specific/contrarian/original angle, and open on it — proving in the first lines that you understand *this* reader's exact problem. No generic truisms ("Most businesses need a CRM"), no empty rhetorical questions, no throat-clearing. Use the verbatim pain phrasings from the inventory.
+- **Skip the basics** — no "What is X?" for BOFU readers with purchase intent. (Advanced is a *topic* choice; you still write with heavy detail.)
 - **Weave the product as demonstration** — the pain is the narrative frame; show the product doing the job as you teach the concept. Not a tacked-on CTA.
-- **Apply the Detail Principle** — every claim backed by concrete, *real* examples, data, or screenshots. Specificity is the quality bar.
+- **Apply the Detail Principle** (`writing-principles.md` → *Applying the Detail Principle*): after every claim, answer the reader's implicit next question with a *real* detail — why it's true, how to do it, a concrete example, real data, or a screenshot. For pain points, paint the specific scenario and consequence, not a stat. Use layered detail (claim → problem → example → dissect). **Cut filler** — any sentence that just restates a claim without adding information. If you can't supply the detail behind a claim, you don't understand it well enough: get it from product docs / VoC / a subject-matter expert, or flag `[VERIFY]`.
 - **Add Originality Nuggets** — real first-hand insight/data competitors don't have. If you have none, get one (interview prompt, product docs, real data) or flag the spot `[VERIFY]`.
 - **Position honestly** — who it's for and who it isn't. Balanced content converts and gets cited.
 - **Close with pain + positioning + one clear CTA** tied to `primary_conversion` (demo/trial/quote). Place a CTA mid-article too where it's natural, not only at the end.

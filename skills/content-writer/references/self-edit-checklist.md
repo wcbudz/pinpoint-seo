@@ -26,6 +26,19 @@ Our angle (1 sentence, beats page one via the gap):
 - [ ] **Specific, not generic?** Every major claim has a concrete, *real* example, number, or screenshot (the Detail Principle). Flag vague sentences.
 - [ ] **At least one Originality Nugget?** A real insight/data/approach competitors don't have.
 
+## The intro (the Specificity Strategy)
+
+- [ ] Opens on a specific/contrarian/original angle that proves you understand *this* reader — not a generic truism or an empty rhetorical question.
+- [ ] Promises to solve a specific problem, in the reader's language, within the first lines.
+- [ ] No throat-clearing / high-school-paper filler before the point.
+
+## The filler test (Detail Principle)
+
+- [ ] **Every claim has a supporting detail** (why / how / example / data / screenshot) — no bare claim-after-claim.
+- [ ] **No filler sentences** that restate a claim without adding information ("X is important. If you're serious, you must do X.").
+- [ ] Pain points are shown as **specific scenarios and consequences**, not just stats.
+- [ ] Uses **layered detail** where it matters: claim → underlying problem → real example → dissected further.
+
 ## Conversion & positioning
 
 - [ ] Opens on the customer's pain point, in their language.
