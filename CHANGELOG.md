@@ -2,6 +2,14 @@
 
 All notable changes to Pinpoint are documented here. Versioning is semantic-ish: patch for skill fixes/additions, minor for meaningful capability jumps, major for breaking skill API changes. Keep `VERSION`, `.claude-plugin/plugin.json`, and `.claude-plugin/marketplace.json` in lockstep.
 
+## Unreleased (tooling — no plugin version change)
+
+Dev-only test harness; does not change any skill behavior, so the plugin version is unchanged.
+
+- **Unit tests** (`test/unit/`, deterministic, no key) — real pytest coverage for `scripts/geo_visibility.py` (mention/citation detection, prominence rank, scoring, share-of-voice, snapshot diffing) and `scripts/geo_perplexity.py` (citation parsing, key loading, no-key exit-2 fallback). 20 tests, run on every commit.
+- **Tier A eval runner** (`test/test_skill_quality.py`) — LLM-as-judge (Gemini Flash) that scores every `skills/*/SKILL.md` for clarity/completeness/actionability. Data-driven over all skills, gated behind `EVALS=1`, results written to `~/.pinpoint-evals/`. See `test/README.md`.
+- Adds `requirements-test.txt`, `conftest.py`, `pytest.ini`. Tier B (E2E against `evals.json`) and Tier C (routing) are documented as not-yet-built.
+
 ## [0.4.3] — Google-quality writing layer
 
 Adds the Google best-practices layer to `content-writer`, incorporating the non-conflicting parts of the established SEO content-writing reference alongside the existing Grow & Convert craft.
