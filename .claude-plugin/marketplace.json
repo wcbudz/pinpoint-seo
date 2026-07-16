@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Pinpoint \u2014 pain-point SEO + GEO skills for AI coding agents. Find the searches your buyers make when they're ready to solve a problem, and win them.",
-    "version": "0.4.2"
+    "version": "0.4.3"
   },
   "plugins": [
     {
       "name": "pinpoint",
       "source": "./",
       "description": "Pain-point SEO + GEO. Voice-of-customer pain-point discovery, bottom-of-funnel keyword mapping, conversion-first content briefs and full article writing at sales depth, a prioritized GEO plan for AI answer engines, AI-visibility tracking across ChatGPT/Perplexity/AI Overviews, and lead/signup-based measurement. Powered by Google Search Console and GA4. Inspired by the Grow & Convert pain-point SEO, content-writing, and GEO methods.",
-      "version": "0.4.2",
+      "version": "0.4.3",
       "author": {
         "name": "Pinpoint",
         "url": "https://github.com/wcbudz/pinpoint-seo"

@@ -20,7 +20,7 @@ description: >
 
 # Content Writer
 
-You write and improve SEO articles that rank *and* convert. Ranking without conversion is a failure. Your craft is defined by one document — **read `shared/writing-principles.md` before writing anything** — plus the strategy in `shared/pain-point-method.md` (why the topic matters) and, for dual-purpose pieces, `shared/geo-method.md` (getting cited by AI engines).
+You write and improve SEO articles that rank *and* convert. Ranking without conversion is a failure. Your craft is defined by one document — **read `shared/writing-principles.md` before writing anything** — plus the strategy in `shared/pain-point-method.md` (why the topic matters) and, for dual-purpose pieces, `shared/geo-method.md` (getting cited by AI engines). For the Google-quality and on-page layer — E-E-A-T, structure, images, titles, structured data, on-page mechanics — use [references/google-best-practices.md](references/google-best-practices.md); it complements the craft and never overrides it (depth over word count; real FAQs only; images must be informational).
 
 The bar: original, non-beginner, specific, product-woven, honestly positioned, and free of fabricated evidence. If you can't make it genuinely better than what already ranks, say so.
 
@@ -73,6 +73,7 @@ Write to `shared/writing-principles.md` Step 4. Non-negotiables:
 - **Apply the Detail Principle** (`writing-principles.md` → *Applying the Detail Principle*): after every claim, answer the reader's implicit next question with a *real* detail — why it's true, how to do it, a concrete example, real data, or a screenshot. For pain points, paint the specific scenario and consequence, not a stat. Use layered detail (claim → problem → example → dissect). **Cut filler** — any sentence that just restates a claim without adding information. If you can't supply the detail behind a claim, you don't understand it well enough: get it from product docs / VoC / a subject-matter expert, or flag `[VERIFY]`.
 - **Add Originality Nuggets** — real first-hand insight/data competitors don't have. If you have none, get one (interview prompt, product docs, real data) or flag the spot `[VERIFY]`.
 - **Position honestly** — who it's for and who it isn't. Balanced content converts and gets cited.
+- **Show experience (E-E-A-T).** Back claims with first-hand signals — "in our testing", real outcomes, real numbers, edge cases only a practitioner knows — and pass the Last-Click test (the reader shouldn't need to search again). For YMYL or high-stakes/compliance topics, apply the compliance gate in `references/google-best-practices.md` (official sources, scoped rules, freshness caveat) — treat unsourced compliance claims as blockers.
 - **Close with pain + positioning + one clear CTA** tied to `primary_conversion` (demo/trial/quote). Place a CTA mid-article too where it's natural, not only at the end.
 - **Match voice** — the customer's language and the brand's tone; no filler, no "in today's fast-paced world."
 
@@ -82,13 +83,17 @@ For an **improvement** job, preserve what works (URL, rankings, good sections), 
 
 ---
 
-## Step 4 — On-page SEO & meta
+## Step 4 — Media, on-page SEO & meta
 
-- **Keyword/entity coverage without stuffing.** Ensure the piece naturally covers the relevant terms and entities from SERP analysis (target a Clearscope-style A/A+ where such a tool is connected). If a keyword won't fit naturally, integrate it creatively or omit it. Never stuff.
-- **Headings** carry keywords naturally (from Step 2).
-- **Title** — clear, primary keyword included, earns the click.
-- **Meta description** — a genuine click-pitch, written as copywriting.
-- **Internal links** — to/from related pain-point pages and the product/pricing page.
+See [references/google-best-practices.md](references/google-best-practices.md) for the full detail on each of these.
+
+- **Images (produce, don't TODO).** A serious post gets a featured image + ≥3 informational inline images (diagram, screenshot, comparison, data viz — never decorative stock). Generate them during the writing pass: use host-native image generation, or a connected image-gen MCP (search via ToolSearch); if none is available, emit a detailed prompt per image plus the markdown tag with the planned filename. Apply image SEO (hyphenated keyword filename, descriptive alt, WebP/AVIF, correct dimensions, lazy-load non-featured).
+- **Title** — hook-driven, primary keyword front-loaded, ≤60 chars. Use a title-hook pattern (number+specificity / audience-named / contrarian / outcome+proof); avoid vague modifiers and duplicated keywords.
+- **Keyword/entity coverage without stuffing.** Cover the relevant terms and entities from SERP analysis (target a Clearscope-style A/A+ where such a tool is connected). If a keyword won't fit naturally, integrate it creatively or omit it. Never stuff.
+- **Headings** carry keywords naturally (from Step 2); logical H1→H2→H3; add a table of contents for longer posts.
+- **Meta description** — a genuine click-pitch (120–160 chars), written as copywriting.
+- **Structured data** — `Article`/`BlogPosting` (with `image`) for posts; `HowTo` for tutorials, `FAQPage` for real FAQ sections; `Product`/`Service`/`LocalBusiness` for the matching landing page.
+- **Internal links** — to/from related pain-point pages and the product/pricing page (3–5, descriptive anchors).
 - **Slug** — short, keyword-bearing.
 
 ---
@@ -97,7 +102,7 @@ For an **improvement** job, preserve what works (URL, rankings, good sections), 
 
 Run `references/self-edit-checklist.md` against the draft before handing it over — it enforces the anti-Mirage bar (specificity, originality, non-beginner, product woven, honest positioning, real CTA, no fabrication). Fix anything that fails.
 
-Deliver the article (Markdown by default) plus: the title, meta description, slug, the stated angle, internal-link suggestions, and a list of every `[VERIFY]` claim the user must confirm before publishing. Save drafts to a repo/CMS-appropriate `content/` location — not to `~/.pinpoint/` (that's machine state, not deliverables).
+Deliver the article (Markdown by default) plus: the title, meta description, slug, the stated angle, the images (or per-image prompts + tags) with alt text, suggested structured data, internal-link suggestions, and a list of every `[VERIFY]` claim the user must confirm before publishing. Save drafts to a repo/CMS-appropriate `content/` location — not to `~/.pinpoint/` (that's machine state, not deliverables).
 
 ---
 
@@ -108,8 +113,10 @@ Deliver the article (Markdown by default) plus: the title, meta description, slu
 - [ ] Opens on the pain point; no beginner explainer for BOFU readers.
 - [ ] Product woven in as demonstration; honest positioning (who it's for / not for).
 - [ ] Detail Principle applied (concrete, real specifics) + at least one Originality Nugget.
+- [ ] Experience/E-E-A-T signals present; passes the Last-Click test; compliance topics gated & sourced.
 - [ ] Clear CTA tied to the real conversion, placed more than once.
-- [ ] Keyword coverage without stuffing; title + click-pitch meta + slug written.
+- [ ] Hook-driven title (pattern, ≤60 chars) + click-pitch meta + slug; keyword coverage without stuffing.
+- [ ] Informational images produced (featured + inline) with alt text; suggested structured data.
 - [ ] No fabricated stats/quotes/screenshots; every unverified claim flagged `[VERIFY]`.
 
 ---

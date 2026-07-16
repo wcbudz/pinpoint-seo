@@ -2,6 +2,20 @@
 
 All notable changes to Pinpoint are documented here. Versioning is semantic-ish: patch for skill fixes/additions, minor for meaningful capability jumps, major for breaking skill API changes. Keep `VERSION`, `.claude-plugin/plugin.json`, and `.claude-plugin/marketplace.json` in lockstep.
 
+## [0.4.3] — Google-quality writing layer
+
+Adds the Google best-practices layer to `content-writer`, incorporating the non-conflicting parts of the established SEO content-writing reference alongside the existing Grow & Convert craft.
+
+**New reference:**
+- `content-writer/references/google-best-practices.md` — E-E-A-T (Experience/Expertise/Authoritativeness/Trustworthiness) with a YMYL + high-stakes/compliance gate, helpful-content signals and the Last-Click test, article structure, four title-hook patterns, an images section (informational-only, generation surfaces, image SEO), search-intent matching, landing/service/product/location page structures, structured data, an on-page checklist, and content/AI anti-patterns.
+
+**Reconciled the two genuine tensions** so nothing conflicts with the craft:
+- Depth over word count (never pad; ~1,000 words is a typical consequence of covering BOFU subtopics at sales depth, not a target).
+- FAQ only when it answers real objections/PAA — not a forced block for "AI optimization."
+- Images must be informational, never decorative (both sources already agree).
+
+**Wiring:** `content-writer` now covers images (produced during the writing pass, not a TODO), hook-driven titles, structured data, and E-E-A-T/compliance in its draft + on-page steps; the self-edit checklist and the primary eval gained matching checks. No NotFair branding carried over.
+
 ## [0.4.2] — Reference libraries + eval fixtures
 
 Rounds out every skill with supporting references and test fixtures. No behavior change to the playbooks; this makes them more usable and testable.

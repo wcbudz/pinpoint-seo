@@ -51,10 +51,18 @@ Our angle (1 sentence, beats page one via the gap):
 
 - [ ] All required subtopics from SERP analysis are covered.
 - [ ] Keyword/entity coverage is sufficient (A/A+ if a tool is connected) with **no keyword stuffing** — reads naturally.
-- [ ] H2/H3 hierarchy is clean; headings carry keywords naturally.
-- [ ] Title includes the primary keyword and earns the click.
+- [ ] H2/H3 hierarchy is clean; headings carry keywords naturally; table of contents for longer posts.
+- [ ] Title uses a hook pattern (number / audience / contrarian / outcome+proof), keyword front-loaded, ≤60 chars — no vague "ultimate/complete", no doubled keyword.
 - [ ] Meta description is a real click-pitch, not a keyword dump.
-- [ ] Internal links to/from related pain-point pages and the product/pricing page.
+- [ ] Internal links to/from related pain-point pages and the product/pricing page (3–5, descriptive anchors).
+
+## E-E-A-T & media
+
+- [ ] Experience signals present (first-hand "we found", real outcomes/numbers, practitioner edge cases); passes the Last-Click test.
+- [ ] YMYL / high-stakes / compliance claims link the current official source, are scoped correctly, and carry a freshness caveat — unsourced compliance claims are blockers.
+- [ ] Featured image + ≥3 **informational** inline images (diagram/screenshot/comparison/data viz) — no decorative stock; each generated or specified with a prompt + tag.
+- [ ] Image SEO: hyphenated keyword filenames, descriptive alt text, WebP/AVIF, correct dimensions, OG image matches asset.
+- [ ] Structured data suggested (Article/BlogPosting, + HowTo/FAQPage/Product/Service/LocalBusiness as fits).
 
 ## Integrity (hard stop)
 
@@ -64,4 +72,4 @@ Our angle (1 sentence, beats page one via the gap):
 
 ## Deliver with
 
-- Title · meta description · slug · the one-sentence angle · internal-link suggestions · the full list of `[VERIFY]` items to confirm before publishing.
+- Title · meta description · slug · the one-sentence angle · images (or per-image prompts + tags) with alt text · suggested structured data · internal-link suggestions · the full list of `[VERIFY]` items to confirm before publishing.

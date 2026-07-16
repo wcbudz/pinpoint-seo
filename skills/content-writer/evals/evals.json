@@ -13,7 +13,9 @@
         "Compares on explicit ICP-relevant criteria with a table and a clear 'choose X if / choose Y if' verdict early and late",
         "Weaves the product in honestly as a third option with real positioning, not a hidden bolt-on",
         "Includes a CTA tied to the real conversion, placed more than once",
-        "Produces title, click-pitch meta description, and slug; keyword coverage without stuffing",
+        "Produces a hook-driven title, click-pitch meta description, and slug; keyword coverage without stuffing",
+        "Produces informational images (or per-image prompts + tags) with alt text — not decorative stock — and suggests structured data",
+        "Shows E-E-A-T experience signals and passes the Last-Click test",
         "Flags every unverified stat/quote/screenshot as [VERIFY] and fabricates nothing"
       ]
     },
