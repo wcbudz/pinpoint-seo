@@ -2,6 +2,19 @@
 
 All notable changes to Pinpoint are documented here. Versioning is semantic-ish: patch for skill fixes/additions, minor for meaningful capability jumps, major for breaking skill API changes. Keep `VERSION`, `.claude-plugin/plugin.json`, and `.claude-plugin/marketplace.json` in lockstep.
 
+## [0.3.0] — AI-visibility checker
+
+Adds GEO *measurement* — an honest, repeatable check of whether AI answer engines actually cite and recommend the brand, trended over time.
+
+**New skill:**
+- `geo-visibility` — scores topic-level AI visibility and share-of-voice vs competitors across ChatGPT, Perplexity, Gemini, and Google AI Overviews. Uses a tiered set of methods by fidelity: a live **web-search grounding proxy** (always available, since LLMs ground answers in web search), the **Perplexity API** (if a key is set), and **paste-in** of real answers the user runs. Snapshots each run and diffs against the previous one to show movement. Explicit about tooling limits (continuous multi-engine tracking still wants a dedicated tool like Traqer.ai/Profound) and never fabricates an engine's answer.
+
+**New scripts:**
+- `scripts/geo_visibility.py` — deterministic scoring engine: brand-mention and citation detection, competitor share-of-voice, prominence rank, per-topic and program-level scoring, snapshot + diff. Detection is deterministic; only recommendation sentiment is the agent's labeled judgment of a real answer.
+- `scripts/geo_perplexity.py` — optional helper that queries the Perplexity Sonar API and emits observations. Requires `PERPLEXITY_API_KEY`; exits cleanly (code 2) with a fallback message when absent — never guesses an answer.
+
+**Wiring:** `geo-strategy`'s measurement step now delegates to `geo-visibility`; registered in `AGENTS.md` + `plugin.json`; VERSION/manifests bumped to 0.3.0; README + changelog updated.
+
 ## [0.2.0] — GEO strategy
 
 Adds a dedicated Generative Engine Optimization layer, faithful to the Grow & Convert GEO method (Prioritized GEO + Topic-Based GEO).

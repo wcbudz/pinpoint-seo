@@ -105,7 +105,7 @@ List any low-cost on-site improvements (clear takeaways, natural FAQ where it ge
 
 Set up topic-level, holistic measurement — not per-article attribution (see `shared/geo-method.md`):
 
-- **Topic-level AI visibility:** the list of BOFU topics to check across ChatGPT/Perplexity/AI Overviews, and how (dedicated tool, or a manual/agent spot-check cadence). Track topics, not vanity prompts.
+- **Topic-level AI visibility:** the list of BOFU topics to check across ChatGPT/Perplexity/AI Overviews. Run [geo-visibility](../geo-visibility/SKILL.md) to score and trend this — it uses a web-search grounding proxy (always), the Perplexity API (if a key is set), and paste-in of real answers. Track topics, not vanity prompts.
 - **Self-reported attribution:** recommend a "How did you hear about us?" field on forms/sales calls.
 - **AI referral traffic:** watch referrals from `chatgpt.com`, `perplexity.ai`, etc. in GA4 (a floor, undercounts).
 - **Holistic organic + branded lift:** track total organic conversions and branded-search trend over time; hand the conversion side to [conversion-tracking](../conversion-tracking/SKILL.md).
@@ -143,4 +143,5 @@ Deliver one document:
 
 - **Execute Tier 1:** [content-brief](../content-brief/SKILL.md) — sales-depth briefs for each owned page (use its GEO checklist).
 - **Feed the map:** [pain-point-discovery](../pain-point-discovery/SKILL.md) and [bofu-keyword-mapping](../bofu-keyword-mapping/SKILL.md) — more angles and BOFU queries.
+- **Track AI visibility:** [geo-visibility](../geo-visibility/SKILL.md) — score and trend which topics you're cited for across the engines.
 - **Measure outcomes:** [conversion-tracking](../conversion-tracking/SKILL.md) — the organic-conversion side of GEO.

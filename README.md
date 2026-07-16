@@ -27,7 +27,7 @@ This works for classic search **and GEO** (Generative Engine Optimization) — p
 
 ## The loop
 
-Five skills that form a closed loop:
+Six skills that form a closed loop:
 
 | # | Skill | What it does |
 |---|-------|--------------|
@@ -35,7 +35,8 @@ Five skills that form a closed loop:
 | 2 | **bofu-keyword-mapping** | Turns pain points into prioritized bottom-of-funnel keywords across six categories (category, comparison, alternatives, best-of, use-case, product-specific), ranked by Business Potential. |
 | 3 | **content-brief** | Produces conversion-first briefs (or drafts) for the page types that convert — comparison, alternatives, best-of, category, use-case — at sales-conversation depth. |
 | 4 | **geo-strategy** | Builds a prioritized GEO plan to get recommended by ChatGPT, Perplexity, and AI Overviews — the GEO Priorities Pyramid (owned content → citation outreach → optional on-site) and a GEO Topic Map across every product angle. |
-| 5 | **conversion-tracking** | Joins Google Search Console to GA4 at the page level, scoring each page by the leads it drives. Winners to double down on; traffic-with-no-conversions to fix. |
+| 5 | **geo-visibility** | Tracks whether AI engines actually cite you: a web-search grounding proxy (always), the Perplexity API (if keyed), and paste-in of real answers → a topic-level visibility + share-of-voice scorecard, snapshotted to show movement over time. |
+| 6 | **conversion-tracking** | Joins Google Search Console to GA4 at the page level, scoring each page by the leads it drives. Winners to double down on; traffic-with-no-conversions to fix. |
 
 Run them in order for a new program, or jump in anywhere.
 

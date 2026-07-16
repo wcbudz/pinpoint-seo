@@ -26,6 +26,7 @@ The skills form a loop. Run them in order for a new program; jump in anywhere fo
 | Turn pain points into prioritized BOFU keywords (category, comparison, alternatives, best-of, use-case); rank by intent not volume | `bofu-keyword-mapping` | `skills/bofu-keyword-mapping/SKILL.md` |
 | Write a conversion-first content brief or draft (comparison / alternatives / best-of / category / use-case page); GEO-ready | `content-brief` | `skills/content-brief/SKILL.md` |
 | Build a prioritized GEO plan; "get cited by AI", "rank in ChatGPT/Perplexity/AI Overviews", GEO topic map, citation outreach, AI SEO strategy | `geo-strategy` | `skills/geo-strategy/SKILL.md` |
+| Check/track AI-answer-engine visibility; "am I showing up in ChatGPT/Perplexity", AI citation tracking, GEO scorecard, share of voice in AI answers | `geo-visibility` | `skills/geo-visibility/SKILL.md` |
 | Measure pages by leads/signups (GSC + GA4); "which pages convert"; "is my SEO driving revenue"; traffic-but-no-conversions | `conversion-tracking` | `skills/conversion-tracking/SKILL.md` |
 
 ---
