@@ -1,0 +1,40 @@
+{
+  "_comment": "Example input for scripts/geo_visibility.py. Illustrative data for a staff-scheduling SaaS. Replace with real observations gathered via web-search grounding proxy, the Perplexity API, and/or paste-in of real answers. brand_recommended is set ONLY on real read answers (paste/api), never on web_proxy. See observation-schema.md.",
+  "domain": "acme.com",
+  "brand_terms": ["Acme", "AcmeSchedule"],
+  "brand_domains": ["acme.com"],
+  "competitors": ["Deputy", "When I Work", "Homebase"],
+  "competitor_domains": {"Deputy": "deputy.com", "Homebase": "joinhomebase.com", "When I Work": "wheniwork.com"},
+  "observations": [
+    {
+      "topic": "best employee scheduling software for restaurants",
+      "engine": "perplexity",
+      "method": "api",
+      "answer_text": "For restaurants, the most recommended options are Deputy, Homebase, and AcmeSchedule, which reviewers praise for automatic conflict detection.",
+      "cited_domains": ["deputy.com", "joinhomebase.com", "acme.com"],
+      "brand_recommended": true
+    },
+    {
+      "topic": "best employee scheduling software for restaurants",
+      "engine": "web_proxy",
+      "method": "web_proxy",
+      "answer_text": "Deputy — best overall scheduling. Homebase — free scheduling for small teams. When I Work — shift planning. Capterra list of scheduling tools.",
+      "cited_domains": ["deputy.com", "joinhomebase.com", "wheniwork.com", "capterra.com"]
+    },
+    {
+      "topic": "When I Work alternatives",
+      "engine": "chatgpt",
+      "method": "paste",
+      "answer_text": "Popular When I Work alternatives include Deputy, Homebase, and Acme. Acme stands out for its auto-scheduling and labor-cost visibility.",
+      "cited_domains": [],
+      "brand_recommended": true
+    },
+    {
+      "topic": "how to stop double booking staff",
+      "engine": "web_proxy",
+      "method": "web_proxy",
+      "answer_text": "Deputy guide to avoiding double bookings. Homebase scheduling tips. Sling shift management best practices.",
+      "cited_domains": ["deputy.com", "joinhomebase.com", "getsling.com"]
+    }
+  ]
+}

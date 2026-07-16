@@ -83,6 +83,8 @@ Output: a prioritized list of owned pages to create/upgrade, each tagged with it
 
 ## Step 4 — Tier 2 plan: off-site citation outreach
 
+> **Reference:** [references/citation-outreach-playbook.md](references/citation-outreach-playbook.md) — how to find cited domains, qualify targets, pick outreach angles, and draft pitches (Pinpoint drafts; the user sends).
+
 Identify where LLMs already cite for the target topics, then plan outreach there.
 
 1. **Find the cited domains.** For each priority topic, determine which sources currently get cited/recommended by the AI engines. Best-effort options (be honest about limits):

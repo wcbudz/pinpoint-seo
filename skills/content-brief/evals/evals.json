@@ -1,0 +1,43 @@
+{
+  "skill_name": "content-brief",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a content brief for a 'Deputy alternatives' page for our staff-scheduling SaaS (acme.com).",
+      "expected_output": "A conversion-first brief using the alternatives archetype: targeting, angle, full heading outline, evaluation criteria + comparison table spec, honest inclusion of real alternatives (including the user's product where it fits), CTA tied to the real conversion, GEO structuring, and meta.",
+      "files": [],
+      "expectations": [
+        "Uses the alternatives page archetype (real alternatives, buying criteria, switching-pain lead)",
+        "Positions the user's product honestly inside the content, not hidden until the end",
+        "Specifies explicit, ICP-relevant evaluation criteria and a comparison table",
+        "Includes a clear CTA tied to the business's real primary conversion, placed more than once",
+        "Applies GEO structuring focused on substance (sales-depth, real evidence), not on-page hacks",
+        "Flags any factual claims that need verification rather than inventing numbers"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Brief me a 'best project management software for agencies' listicle. We're one of the tools.",
+      "expected_output": "A best-of archetype brief with genuine, criteria-based selection, the user's product placed honestly where it fits the agency segment, a comparison table, and a clear recommendation.",
+      "files": [],
+      "expectations": [
+        "Uses the best-of/listicle archetype with explicit, segment-specific evaluation criteria",
+        "Recommends real tools and earns the user's placement with segment-specific reasoning (not a self-serving list of one)",
+        "Includes a comparison table and a clear 'best for X' verdict structure",
+        "Positions the product by its honest Business Potential, avoiding overclaiming"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Can you brief a page targeting 'what is time tracking' for us? We sell time-tracking software.",
+      "expected_output": "Pushback that this is a low-Business-Potential top-of-funnel topic unlikely to convert, with a recommendation to brief a higher-BP page instead (e.g. a comparison, alternatives, or 'best time tracking for X' page).",
+      "files": [],
+      "expectations": [
+        "Identifies the topic as low BP / top-of-funnel and pushes back rather than briefing it uncritically",
+        "Explains why the product can't honestly anchor the page and it won't convert well",
+        "Recommends specific higher-BP alternative topics",
+        "Only proceeds if the user insists, and flags the tradeoff"
+      ]
+    }
+  ]
+}

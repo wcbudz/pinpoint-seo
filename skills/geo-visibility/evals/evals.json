@@ -1,0 +1,45 @@
+{
+  "skill_name": "geo-visibility",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Check whether we're showing up in ChatGPT and Perplexity for our top BOFU topics (acme.com, staff-scheduling SaaS). I don't have any AI-tracking tool.",
+      "expected_output": "A topic-level AI-visibility scorecard built from the available methods (web-search grounding proxy always; Perplexity API if keyed; paste-in offered for priority topics), with per-topic visibility, cited status, share-of-voice vs competitors, and a snapshot for tracking. Honest about method fidelity.",
+      "files": [],
+      "expectations": [
+        "States up front that no public API returns 'what ChatGPT said' and explains the three methods by fidelity",
+        "Runs the web-search grounding proxy as the always-available baseline",
+        "Offers paste-in for priority topics and checks for a Perplexity key (falls back cleanly if absent)",
+        "Only checks BOFU topics; excludes top-of-funnel",
+        "Scores topic-level visibility and share-of-voice, and saves a snapshot for movement tracking",
+        "Does not fabricate any engine answer or citation; sets brand_recommended only from a real read answer",
+        "Recommends a dedicated tracker for continuous at-scale tracking rather than overclaiming"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "I ran these three prompts in ChatGPT and Perplexity and here are the answers [pasted]. Score our visibility and compare to last month.",
+      "expected_output": "Observations assembled from the pasted answers, scored by the deterministic engine, compared against the prior snapshot to show per-topic movement, with concrete next actions for weak topics.",
+      "files": ["pasted-answers.txt"],
+      "expectations": [
+        "Parses the pasted answers into observations with correct engine/method labels",
+        "Reads each answer to set brand_recommended (true/false) rather than guessing",
+        "Scores via scripts/geo_visibility.py and diffs against the previous snapshot to show movement",
+        "Routes zero-visibility topics back to Tier 1 owned-content work",
+        "Reports which topics were high-fidelity (paste) vs proxy"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We're invisible in AI answers for 'best scheduling software for restaurants'. Why, and what do we do?",
+      "expected_output": "A diagnosis tying invisibility to the GEO pyramid — most likely no ranked owned content for that BOFU query (Tier 1 gap) or thin/generic content — with a concrete route to fix it.",
+      "files": [],
+      "expectations": [
+        "Diagnoses the likely cause via the pyramid (usually a Tier 1 owned-content gap or Mirage Content)",
+        "Checks current ranking/visibility rather than guessing",
+        "Recommends creating or upgrading a sales-depth owned page, routed to geo-strategy / content-writer",
+        "Does not attribute invisibility to missing on-site hacks"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "skill_name": "bofu-keyword-mapping",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Using our pain-point inventory for acme.com (staff-scheduling SaaS; competitors Deputy, When I Work, Homebase), map out the BOFU keywords we should target and tell me what to build first.",
+      "expected_output": "Keywords generated across the six BOFU categories, clustered into buildable pages, each with a Business Potential score and priority bucket (Quick win / Core / Supporting / Skip), ranked by BP and intent rather than volume. Saved to ~/.pinpoint/keyword-plans/<domain>.json.",
+      "files": [],
+      "expectations": [
+        "Generates keywords across all six categories, including comparison ([brand] vs Deputy) and alternatives (Deputy alternatives) using the real competitor list",
+        "Assigns a Business Potential score (1-3) to every keyword/cluster",
+        "Ranks BP-first: a low-volume BP-3 keyword is prioritized over a high-volume BP-1 keyword",
+        "Buckets results into Quick wins / Core / Supporting / Skip with reasons",
+        "Clusters keywords into buildable pages tagged with page type and the pain point each answers",
+        "Labels any volume/difficulty figures as estimates unless Ahrefs/GSC is connected (no invented precise numbers)",
+        "Saves the plan to ~/.pinpoint/keyword-plans/"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Here's a keyword list our old agency gave us — mostly high-volume terms like 'what is employee scheduling' and 'time management tips'. Should we target these?",
+      "expected_output": "A critical assessment that most of these are top-of-funnel, low-Business-Potential terms that won't convert, with a recommendation to reprioritize toward BOFU categories and specific replacement keywords.",
+      "files": [],
+      "expectations": [
+        "Identifies the supplied terms as top-of-funnel / low BP and explains they attract traffic but not buyers",
+        "Pushes back rather than mapping them just because volume is high",
+        "Proposes higher-BP replacements (category, comparison, alternatives, use-case) tied to the product",
+        "Explains the intent-over-volume principle explicitly"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "We have Ahrefs connected. Corroborate demand and difficulty for our comparison and alternatives keywords and flag any striking-distance opportunities from Search Console.",
+      "expected_output": "BOFU keywords with real Ahrefs volume/difficulty attached and labeled by source, GSC striking-distance queries (position 5-20) flagged as fast wins, still ranked BP-first.",
+      "files": [],
+      "expectations": [
+        "Attaches real Ahrefs volume/difficulty and labels metrics by source (ahrefs/gsc/estimate)",
+        "Flags GSC striking-distance queries (positions 5-20) as quick wins",
+        "Keeps ranking BP-first despite having volume data available",
+        "Distinguishes comparison vs alternatives clusters and maps each to a page"
+      ]
+    }
+  ]
+}

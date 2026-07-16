@@ -2,6 +2,21 @@
 
 All notable changes to Pinpoint are documented here. Versioning is semantic-ish: patch for skill fixes/additions, minor for meaningful capability jumps, major for breaking skill API changes. Keep `VERSION`, `.claude-plugin/plugin.json`, and `.claude-plugin/marketplace.json` in lockstep.
 
+## [0.4.2] — Reference libraries + eval fixtures
+
+Rounds out every skill with supporting references and test fixtures. No behavior change to the playbooks; this makes them more usable and testable.
+
+**New references (one per previously-thin skill):**
+- `pain-point-discovery/references/voc-source-playbook.md` — per-source mining recipes, search-query patterns, and extraction prompts for all four VoC sources.
+- `bofu-keyword-mapping/references/keyword-category-recipes.md` — expansion recipes and modifiers for the six categories, with a prioritization worked example showing the volume-vs-BP inversion.
+- `geo-strategy/references/citation-outreach-playbook.md` — finding cited domains, qualifying targets, outreach angles, and draft-don't-send pitching.
+- `conversion-tracking/references/query-recipes.md` — the exact GSC + GA4 query shapes for the page-level conversion join.
+- `geo-visibility/references/example-observations.json` — a ready, runnable example input for `geo_visibility.py` (verified against the engine).
+
+**Eval fixtures — `evals/evals.json` for all seven skills** (3 evals each, 21 total). Each eval's expectations test the method's distinctive behaviors: BP-over-volume ranking, no fabrication, product-in-content, honest tooling limits, and pushback on low-BP topics. Matches the standard `{skill_name, evals:[{id, prompt, expected_output, files, expectations[]}]}` schema.
+
+Every reference is linked from its SKILL.md.
+
 ## [0.4.1] — Deeper writing craft
 
 Enriches `content-writer` and `shared/writing-principles.md` with two more Grow & Convert methods:

@@ -66,7 +66,7 @@ Use as many methods as are available; more methods per topic = a more reliable r
 
 ## Step 2 — Gather observations
 
-Build one **observation** per topic × engine. Collect them into a single JSON matching `scripts/geo_visibility.py`'s input (see `references/observation-schema.md`).
+Build one **observation** per topic × engine. Collect them into a single JSON matching `scripts/geo_visibility.py`'s input (see [references/observation-schema.md](references/observation-schema.md); a ready example is in [references/example-observations.json](references/example-observations.json)).
 
 **Web-search grounding proxy (always):** For each topic, run WebSearch on the BOFU query. Record the hosts of the top ~8–10 organic results and any featured-snippet/answer source, in order, as `cited_domains`; put the result titles+snippets in `answer_text`. Set `engine: "web_proxy"`, `method: "web_proxy"`. This approximates what an LLM sees when it grounds.
 

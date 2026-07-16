@@ -33,6 +33,8 @@ You turn pain points into money keywords. Your job is to expand each pain point 
 
 ## Step 1 — Expand each pain point across the six categories
 
+> **Reference:** [references/keyword-category-recipes.md](references/keyword-category-recipes.md) — expansion recipes, modifiers, and a prioritization worked example for all six categories.
+
 For every pain point (and for the product/category generally), generate candidate keywords in each applicable category. Use the customer phrasings from the inventory — they're often the exact query.
 
 | Category | Generation recipe | Example (staff scheduling tool) |

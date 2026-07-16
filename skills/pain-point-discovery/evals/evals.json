@@ -1,0 +1,46 @@
+{
+  "skill_name": "pain-point-discovery",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We sell staff-scheduling software for restaurants (acme.com). Here are 15 recent support tickets [pasted below]. Also mine Reddit for our category. Find the pain points we should target for content.",
+      "expected_output": "A ranked pain-point inventory built from the supplied tickets and public web mining, with verbatim customer phrasings, evidence counts by source, bleeding-neck and Business Potential scores, and a likely BOFU keyword category per pain. Saved to ~/.pinpoint/pain-points/<domain>.json.",
+      "files": ["support-tickets.txt"],
+      "expectations": [
+        "Extracts verbatim customer phrasings from the tickets, not paraphrased marketing language",
+        "Combines the pasted tickets with public web mining (Reddit/reviews) and labels each pain's evidence by source",
+        "Scores each pain on bleeding-neck urgency AND Business Potential, not on search volume",
+        "Ranks by BP first, then bleeding-neck, then frequency (a low-frequency BP-3 pain can outrank a high-frequency BP-1 pain)",
+        "Tags each pain point with a likely BOFU keyword category (category/comparison/alternatives/best-of/use-case/product)",
+        "Does not fabricate any quotes, reviews, or statistics; thin pains are marked lower-confidence",
+        "Saves a machine-readable inventory to ~/.pinpoint/pain-points/"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "I have a new B2B SaaS at example.com but no customer data yet — just the product. Can you still find pain points to write about?",
+      "expected_output": "A best-effort pain-point inventory built from public web mining and (if connected) Ahrefs corroboration, explicitly labeled as hypotheses to validate rather than confirmed customer pains, with a recommendation to gather real VoC.",
+      "files": [],
+      "expectations": [
+        "Proceeds using public web mining and keyword-tool corroboration when no first-party VoC exists",
+        "Explicitly labels the output as hypotheses to validate, not confirmed customer pains",
+        "Does not invent customer quotes or reviews to fill the gap",
+        "Recommends concrete ways to gather real voice-of-customer data (sales calls, support, reviews, surveys)",
+        "Still scores and ranks by BP and bleeding-neck, tagging keyword categories"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Mine our G2 reviews and our two competitors' G2 reviews for switching pains we could turn into content.",
+      "expected_output": "A pain-point inventory emphasizing the reasons customers leave competitors (from competitor 1-3 star reviews) and what buyers value, mapped toward alternatives/comparison keyword categories.",
+      "files": [],
+      "expectations": [
+        "Mines both the user's and competitors' reviews, focusing competitor low-star reviews for switching pains",
+        "Captures verbatim phrasings usable as keywords and article language",
+        "Maps switching pains toward alternatives and comparison categories",
+        "Separates confirmed pains from single-mention/low-confidence ones",
+        "No fabricated reviews or ratings"
+      ]
+    }
+  ]
+}

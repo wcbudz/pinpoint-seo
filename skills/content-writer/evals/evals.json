@@ -1,0 +1,48 @@
+{
+  "skill_name": "content-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write the full article for 'When I Work vs Deputy' for our staff-scheduling SaaS. We compete with both.",
+      "expected_output": "A complete comparison article that opens with the Specificity Strategy (specific reader + angle), runs on the Detail Principle (a real supporting detail behind every claim), compares on ICP-relevant criteria with a table and clear verdict, weaves the product in honestly, closes with a real CTA, and includes title, click-pitch meta, and slug. Unverified claims flagged [VERIFY].",
+      "files": [],
+      "expectations": [
+        "Runs SERP analysis first (ranking post type, required subtopics, gaps, search intent) before writing",
+        "Opens with a specific/contrarian angle proving it understands this reader — no generic truism or empty rhetorical question",
+        "Every major claim has a concrete supporting detail (why/how/example/data); no bare claim-after-claim and no filler sentences",
+        "Compares on explicit ICP-relevant criteria with a table and a clear 'choose X if / choose Y if' verdict early and late",
+        "Weaves the product in honestly as a third option with real positioning, not a hidden bolt-on",
+        "Includes a CTA tied to the real conversion, placed more than once",
+        "Produces title, click-pitch meta description, and slug; keyword coverage without stuffing",
+        "Flags every unverified stat/quote/screenshot as [VERIFY] and fabricates nothing"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "This page ranks on page 1 for 'route planning software' but gets almost no demo requests: [URL]. Rewrite it to convert.",
+      "expected_output": "An improvement pass that diagnoses the conversion gap (intent mismatch, weak/absent product positioning, or buried CTA), surgically fixes it while preserving what already ranks, and strengthens specificity and CTA placement.",
+      "files": [],
+      "expectations": [
+        "Fetches and diffs the live page against SERP intent and required subtopics",
+        "Diagnoses a specific conversion cause (intent mismatch / weak positioning / buried CTA / generic content)",
+        "Preserves sections that already rank; does not gratuitously rewrite everything",
+        "Adds honest product positioning and a clear, well-placed CTA tied to the real conversion",
+        "Raises specificity with real detail; flags anything unverified as [VERIFY]"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Write us a blog post on 'how to reduce employee no-shows' — make it specific, we hate generic fluff.",
+      "expected_output": "A non-beginner use-case article that leads with the pain in the reader's language, teaches a genuinely specific method with layered detail and at least one originality nugget, demonstrates the product doing the job, and passes the Mirage test.",
+      "files": [],
+      "expectations": [
+        "Leads with the specific pain and its consequences (scenario, not a statistic)",
+        "Teaches a concrete method with layered detail (claim -> problem -> example -> dissection), not high-level advice",
+        "Includes at least one originality nugget (real first-hand insight or data), or flags it [VERIFY]",
+        "Demonstrates the product as the fast way to do the job, honestly positioned",
+        "Passes the Mirage test: could only this company have written it",
+        "No fabricated statistics or quotes"
+      ]
+    }
+  ]
+}

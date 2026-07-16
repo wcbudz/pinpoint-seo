@@ -31,6 +31,8 @@ You prove (or disprove) the program in business outcomes. Pain-point SEO is only
 
 ---
 
+> **Reference:** [references/query-recipes.md](references/query-recipes.md) — the exact GSC + GA4 query shapes for the page-level join.
+
 ## Step 1 — Pull search performance (GSC)
 
 For the reporting window (default last 28 days; offer 90 for stability), pull **page-level** metrics for the pain-point pages: clicks, impressions, average position, and top queries per page. Use `scripts/analyze_gsc.py` / `scripts/show_gsc.py` via `$SKILL_SCRIPTS`, or the GSC MCP `runScript` with `search.queryParallel` for many pages at once.

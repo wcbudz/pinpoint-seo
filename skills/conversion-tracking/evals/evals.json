@@ -1,0 +1,44 @@
+{
+  "skill_name": "conversion-tracking",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Which of our pain-point pages are actually driving demo requests? (acme.com, GA4 and Search Console connected, demo request is our conversion.)",
+      "expected_output": "A per-page scorecard sorted by primary conversions (not clicks), joining GSC search performance to GA4 demo-request events at the landing-page level, each page classified Winner / Ranking-not-converting / Not-ranking-yet / Dud with a concrete action, plus a program-level summary.",
+      "files": [],
+      "expectations": [
+        "Uses GA4 key events (demo requests) as the headline metric, not sessions",
+        "Joins GSC and GA4 at the landing-page level and filters to organic traffic",
+        "Separates branded from non-branded search demand",
+        "Sorts the scorecard by conversions, not clicks",
+        "Classifies each page (Winner / Ranking-not-converting / Not-ranking-yet / Dud) with a specific next action",
+        "Surfaces high-traffic zero-conversion pages honestly rather than hiding them"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Show me our SEO conversion report. We have Search Console but GA4 isn't connected yet.",
+      "expected_output": "A clear statement that conversions cannot be reported without GA4 (and that conversions are the point), a walkthrough to connect GA4, and — if the user wants — a GSC-only search-performance diagnostic in the meantime, explicitly not presented as conversion data.",
+      "files": [],
+      "expectations": [
+        "States plainly that conversions cannot be reported without GA4 and does not estimate them",
+        "Walks the user through connecting GA4 and identifying the conversion key event",
+        "Optionally provides a GSC-only performance view labeled as diagnostic, not conversions",
+        "Does not fabricate or infer conversion numbers"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Our 'Deputy alternatives' page gets 1,800 organic visits a month but zero signups. What's going on?",
+      "expected_output": "A 'ranking, not converting' diagnosis: check whether it ranks for the intended high-intent query, whether the product is positioned in the content, and whether the CTA is present/visible, with a recommendation to hand the page to content-writer for a conversion pass.",
+      "files": [],
+      "expectations": [
+        "Classifies the page as ranking-but-not-converting and investigates the cause",
+        "Checks the actual queries it ranks for (intent match) via GSC",
+        "Hypothesizes specific causes: intent mismatch, weak/absent product positioning, or buried CTA",
+        "Recommends a concrete fix and routes it to content-writer for a conversion pass",
+        "Frames the 1,800 visits as a diagnostic, not a success"
+      ]
+    }
+  ]
+}

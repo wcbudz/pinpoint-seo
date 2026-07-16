@@ -50,6 +50,8 @@ Ask the user which sources to use. If they only have the product URL and nothing
 
 ## Step 2 — Mine each available source
 
+> **Reference:** [references/voc-source-playbook.md](references/voc-source-playbook.md) — per-source mining recipes, search-query patterns, and extraction prompts.
+
 For each source, extract raw **pain statements** — verbatim or lightly cleaned phrases where a person expresses a problem, frustration, workaround, desired outcome, or evaluation criterion. Capture:
 
 - the **verbatim phrase** (this is the asset — customer language beats marketing language),

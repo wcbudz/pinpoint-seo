@@ -1,0 +1,46 @@
+{
+  "skill_name": "geo-strategy",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I want us to get recommended by ChatGPT and Perplexity for our category (staff-scheduling SaaS, acme.com). Build me a GEO plan.",
+      "expected_output": "A prioritized GEO plan organized by the GEO Priorities Pyramid (Tier 1 owned BOFU content, Tier 2 citation outreach, Tier 3 optional on-site), a GEO Topic Map across product angles, sales-depth content requirements, and an honest topic-level measurement plan. Topic map saved to ~/.pinpoint/geo/<domain>-topic-map.json.",
+      "files": [],
+      "expectations": [
+        "Organizes the plan by the GEO Priorities Pyramid with Tier 1 owned content as the clear priority",
+        "Explains grounding: AI visibility follows BOFU Google rankings (~77-82% correlation)",
+        "Targets BOFU topics only and excludes top-of-funnel with the reason given",
+        "Builds a GEO Topic Map across categories, competitors, use cases, personas, capabilities, and pain points",
+        "Requires sales-depth, interview-sourced content and warns against generic Mirage Content",
+        "Labels on-site tactics (llms.txt, question headings, schema-for-AI) as optional and low-impact, not the strategy",
+        "Sets up honest topic-level measurement and states tooling limits (no proprietary tracker bundled)",
+        "Saves the topic map to ~/.pinpoint/geo/"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Someone told me to add an llms.txt file and rewrite all my headings as questions to rank in AI. Should we do that?",
+      "expected_output": "A clear redirect: on-site formatting tactics are Tier 3 and low-impact and won't create AI visibility on their own; the real levers are ranking sales-depth BOFU owned content (Tier 1) and citation outreach (Tier 2).",
+      "files": [],
+      "expectations": [
+        "States that llms.txt and question-headings are Tier 3, low-impact, and don't create exposure without ranked content",
+        "Redirects effort to Tier 1 owned content and Tier 2 citation outreach",
+        "Explains the exposure-vs-understanding distinction",
+        "Does not fabricate evidence that on-site hacks work"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "For our top 3 BOFU topics, who is getting cited in AI answers today and how do we get in there?",
+      "expected_output": "A Tier 2 citation-outreach plan: identify the domains cited for each topic (via a tracker, engine spot-checks, or web-search proxy), qualify industry-specific targets over generic ones, and draft reader-first outreach the user can send.",
+      "files": [],
+      "expectations": [
+        "Identifies cited domains per topic using an honest method (tracker / paste-in / web-search proxy) and states the method's fidelity",
+        "Prioritizes industry-specific sites over generic platforms (Reddit/Wikipedia)",
+        "Assigns an outreach angle per target (listicle inclusion, expert quote, guest post)",
+        "Drafts pitches but does not send anything on the user's behalf",
+        "Ties outreach back to re-measuring visibility"
+      ]
+    }
+  ]
+}
