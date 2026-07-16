@@ -1,0 +1,15 @@
+{
+  "name": "pinpoint",
+  "version": "0.1.0",
+  "description": "Pain-point SEO + GEO for AI coding agents. Mines real customer language (voice-of-customer) into bottom-of-funnel search topics, maps them to high-intent BOFU keywords, writes conversion-first content briefs, and measures results by leads and signups instead of raw traffic. Powered by Google Search Console and GA4. Inspired by the Grow & Convert pain-point SEO method.",
+  "author": {
+    "name": "Pinpoint",
+    "url": "https://github.com/wcbudz/pinpoint-seo"
+  },
+  "skills": [
+    "./skills/pain-point-discovery",
+    "./skills/bofu-keyword-mapping",
+    "./skills/content-brief",
+    "./skills/conversion-tracking"
+  ]
+}
