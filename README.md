@@ -15,13 +15,14 @@ Free, open-source, MIT-licensed. It's a set of AI-agent *skills* — there's no 
 3. [Install](#install)
 4. [Connect your data](#connect-your-data)
 5. [The workflow, end to end](#the-workflow-end-to-end)
-6. [The six skills in depth](#the-six-skills-in-depth)
+6. [The seven skills in depth](#the-seven-skills-in-depth)
    - [1. pain-point-discovery](#1-pain-point-discovery)
    - [2. bofu-keyword-mapping](#2-bofu-keyword-mapping)
    - [3. content-brief](#3-content-brief)
-   - [4. geo-strategy](#4-geo-strategy)
-   - [5. geo-visibility](#5-geo-visibility)
-   - [6. conversion-tracking](#6-conversion-tracking)
+   - [4. content-writer](#4-content-writer)
+   - [5. geo-strategy](#5-geo-strategy)
+   - [6. geo-visibility](#6-geo-visibility)
+   - [7. conversion-tracking](#7-conversion-tracking)
 7. [The methods behind it](#the-methods-behind-it)
 8. [Where Pinpoint stores things](#where-pinpoint-stores-things)
 9. [Configuration](#configuration)
@@ -68,7 +69,7 @@ Everything degrades gracefully: connect nothing and Pinpoint still runs on your 
 /plugin install pinpoint@wcbudz
 ```
 
-Verify with `/plugin` (list installed). Claude Code reads [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json) directly, so all six skills become available as `/pinpoint:<name>`.
+Verify with `/plugin` (list installed). Claude Code reads [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json) directly, so all seven skills become available as `/pinpoint:<name>`.
 
 ### Codex, Hermes, or any other agent
 
@@ -104,7 +105,7 @@ First run also builds a **business profile** (ICP, competitors, conversion event
 
 ## The workflow, end to end
 
-The six skills form a loop. Run them in order for a brand-new program, or jump in anywhere for a one-off.
+The seven skills form a loop. Run them in order for a brand-new program, or jump in anywhere for a one-off.
 
 ```
   pain-point-discovery                  ← mine customer language into ranked pains
@@ -114,10 +115,11 @@ The six skills form a loop. Run them in order for a brand-new program, or jump i
           │
           ├──────────────┐
           ▼              ▼
-   content-brief     geo-strategy       ← write pages   /   plan AI visibility
+   content-brief     geo-strategy       ← plan the page  /  plan AI visibility
           │              │
-          │              ▼
-          │        geo-visibility       ← track citations in ChatGPT/Perplexity
+          ▼              ▼
+   content-writer   geo-visibility      ← write/improve  /  track AI citations
+          │              │
           ▼              │
    (publish pages) ◄─────┘
           │
@@ -135,6 +137,7 @@ You:  /pinpoint:pain-point-discovery
 
 You:  /pinpoint:bofu-keyword-mapping        # turns the pains into ranked keywords
 You:  /pinpoint:content-brief               # brief the top "quick win" page
+You:  /pinpoint:content-writer              # write the full article from the brief
 You:  /pinpoint:geo-strategy                # build the GEO plan around the same topics
       ... publish pages ...
 You:  /pinpoint:geo-visibility              # are we getting cited yet?
@@ -143,7 +146,7 @@ You:  /pinpoint:conversion-tracking         # which pages actually drive leads?
 
 ---
 
-## The six skills in depth
+## The seven skills in depth
 
 Each skill can be invoked by its slash command (`/pinpoint:<name>`) or by describing the task in natural language. All examples below are illustrative.
 
@@ -215,11 +218,33 @@ Unlike traditional SEO briefs, these **position your product honestly inside the
 
 **Output.** A brief with targeting, angle/positioning, full heading outline, evaluation criteria + comparison table spec, conversion elements, real-evidence checklist (unverified claims flagged `[VERIFY]`), GEO structuring, and meta. Optionally, the full draft. Reference: [page-archetypes.md](skills/content-brief/references/page-archetypes.md).
 
+**Next:** `content-writer` to draft it; then `geo-visibility` and `conversion-tracking` after publishing.
+
+---
+
+### 4. content-writer
+
+**Invoke:** `/pinpoint:content-writer` · *"write a blog post/article", "draft content for [keyword]", "write this comparison page", "improve/rewrite this page to convert"*
+
+**What it does.** Writes — or improves — the full article, following Grow & Convert's content-writing craft ([shared/writing-principles.md](shared/writing-principles.md)). Its five steps:
+
+1. **Business-value keyword** — starts from a pain point / BOFU keyword (or a `content-brief`).
+2. **SERP analysis** (the #1 step) — reads page one for the target keyword to find the ranking post type, the required subtopics, the gaps, and the true search intent.
+3. **Post type, angle, structure** — matches what ranks unless intent says otherwise; commits to a one-sentence differentiating **angle** that beats page one.
+4. **Draft** — original, **non-beginner** content that leads with the pain point, weaves the product in *as demonstration*, applies the **Detail Principle** (concrete real examples, data, screenshots) and **Originality Nuggets**, positions honestly, and closes with a real CTA.
+5. **On-page + meta** — natural keyword/entity coverage (no stuffing), a keyworded title, and a click-pitch meta description.
+
+It runs a **self-edit checklist** ([self-edit-checklist.md](skills/content-writer/references/self-edit-checklist.md)) before delivering — the "Mirage test": *could only your company have written this?* It never ships generic fluff and **never fabricates** stats, quotes, or screenshots (unverified claims are flagged `[VERIFY]`).
+
+**Inputs.** A `content-brief` (best), or a keyword + pain point; for improvements, the live URL (e.g. a "ranking, not converting" page from `conversion-tracking`).
+
+**Output.** The finished article (Markdown), plus title, meta description, slug, the stated angle, internal-link suggestions, and the list of `[VERIFY]` items to confirm before publishing. Drafts save to your `content/` workflow, not `~/.pinpoint/`.
+
 **Next:** publish, then `geo-visibility` and `conversion-tracking`.
 
 ---
 
-### 4. geo-strategy
+### 5. geo-strategy
 
 **Invoke:** `/pinpoint:geo-strategy` · *"GEO strategy", "get cited by AI", "rank in ChatGPT/Perplexity", "AI SEO strategy", "GEO topic map"*
 
@@ -239,7 +264,7 @@ It also builds a **GEO Topic Map** — the full universe of conversations where 
 
 ---
 
-### 5. geo-visibility
+### 6. geo-visibility
 
 **Invoke:** `/pinpoint:geo-visibility` · *"check my AI visibility", "am I showing up in ChatGPT/Perplexity", "GEO scorecard", "share of voice in AI answers"*
 
@@ -276,7 +301,7 @@ MOVEMENT SINCE LAST CHECK
 
 ---
 
-### 6. conversion-tracking
+### 7. conversion-tracking
 
 **Invoke:** `/pinpoint:conversion-tracking` · *"which pages convert", "is my SEO driving leads", "conversion report", "traffic but no conversions"*
 
@@ -303,6 +328,7 @@ Two shared references define the strategy every skill obeys. Read them to unders
 
 - **[shared/pain-point-method.md](shared/pain-point-method.md)** — the core: intent over volume, the six BOFU categories, "bleeding-neck" problems, Business Potential (BP 1–3) scoring, and measurement-by-conversion.
 - **[shared/geo-method.md](shared/geo-method.md)** — the GEO Priorities Pyramid, grounding, the GEO Topic Map, "Mirage Content," citation outreach, and honest topic-level measurement. Faithful to Grow & Convert's Prioritized/Topic-Based GEO.
+- **[shared/writing-principles.md](shared/writing-principles.md)** — the content-writing craft: the 5-step process, SERP analysis, the Detail Principle, Originality Nuggets, product-weaving, CTAs, on-page + meta, and the anti-Mirage bar.
 
 Both enforce the same guardrails: **never fabricate** stats, quotes, reviews, or citations; **the product goes in the content**; **conversions are the scorecard**, clicks are diagnostics.
 

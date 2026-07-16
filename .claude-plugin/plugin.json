@@ -1,7 +1,7 @@
 {
   "name": "pinpoint",
-  "version": "0.3.0",
-  "description": "Pain-point SEO + GEO for AI coding agents. Mines real customer language (voice-of-customer) into bottom-of-funnel search topics, maps them to high-intent BOFU keywords, writes conversion-first content briefs, builds a prioritized GEO plan, tracks AI-answer-engine visibility (ChatGPT/Perplexity/AI Overviews), and measures results by leads and signups instead of raw traffic. Powered by Google Search Console and GA4. Inspired by the Grow & Convert pain-point SEO and GEO methods.",
+  "version": "0.4.0",
+  "description": "Pain-point SEO + GEO for AI coding agents. Mines real customer language (voice-of-customer) into bottom-of-funnel search topics, maps them to high-intent BOFU keywords, briefs and writes conversion-first articles at sales depth, builds a prioritized GEO plan, tracks AI-answer-engine visibility (ChatGPT/Perplexity/AI Overviews), and measures results by leads and signups instead of raw traffic. Powered by Google Search Console and GA4. Inspired by the Grow & Convert pain-point SEO, content-writing, and GEO methods.",
   "author": {
     "name": "Pinpoint",
     "url": "https://github.com/wcbudz/pinpoint-seo"
@@ -10,6 +10,7 @@
     "./skills/pain-point-discovery",
     "./skills/bofu-keyword-mapping",
     "./skills/content-brief",
+    "./skills/content-writer",
     "./skills/geo-strategy",
     "./skills/geo-visibility",
     "./skills/conversion-tracking"

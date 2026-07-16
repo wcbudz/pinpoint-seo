@@ -90,14 +90,9 @@ Produce a brief a writer (human or AI) can execute without guessing. Include:
 
 ## Step 3 — Optional: draft it
 
-If the user wants the full draft, write it to the archetype and brief. Rules:
-- Genuinely useful and specific — no fluff, no "in today's fast-paced world" filler.
-- Product positioned honestly and prominently; state limitations where they exist.
-- Every factual claim either sourced or flagged `[VERIFY]` for the user.
-- Match the customer's own language (from the pain-point phrasings) in headings and copy.
-- Follow the GEO structuring above so it's citation-ready.
+If the user wants the full article, hand this brief to [content-writer](../content-writer/SKILL.md) — it writes to the Grow & Convert craft in `shared/writing-principles.md` (SERP-driven angle, pain-point lead, product woven as demonstration, the Detail Principle, Originality Nuggets, real CTA, on-page + meta, anti-Mirage, no fabrication). Don't duplicate that logic here; the brief is the input, `content-writer` is the drafter.
 
-Save drafts/briefs under a repo-local `content/` folder or wherever the user's CMS workflow expects; do not write into `~/.pinpoint/` (that's for machine state, not deliverables).
+Save the brief (and any draft) under a repo-local `content/` folder or wherever the user's CMS workflow expects; do not write into `~/.pinpoint/` (that's for machine state, not deliverables).
 
 ---
 
@@ -114,4 +109,5 @@ Save drafts/briefs under a repo-local `content/` folder or wherever the user's C
 
 ## Next best skill
 
+- **Write it:** [content-writer](../content-writer/SKILL.md) — turn this brief into the full article.
 - **After publishing:** [conversion-tracking](../conversion-tracking/SKILL.md) — measure whether the page actually drives leads, and iterate.

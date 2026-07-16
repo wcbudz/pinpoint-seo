@@ -2,6 +2,18 @@
 
 All notable changes to Pinpoint are documented here. Versioning is semantic-ish: patch for skill fixes/additions, minor for meaningful capability jumps, major for breaking skill API changes. Keep `VERSION`, `.claude-plugin/plugin.json`, and `.claude-plugin/marketplace.json` in lockstep.
 
+## [0.4.0] — Content writer
+
+Adds a dedicated article-writing skill, faithful to Grow & Convert's SEO content-writing method — turning briefs and keywords into finished articles that rank *and* convert.
+
+**New skill:**
+- `content-writer` — writes or improves full articles via the 5-step method: business-value keyword → **SERP analysis** (the #1 step: ranking post type, required subtopics, gaps, true intent) → post type/angle/structure → original **non-beginner** draft (pain-point lead, product woven in as demonstration, the **Detail Principle**, **Originality Nuggets**, honest positioning, real CTA) → on-page keyword coverage (no stuffing) + click-pitch meta. Runs a self-edit "Mirage test" before delivering; handles both new content and improving existing pages (e.g. "ranking, not converting" pages from `conversion-tracking`). Never ships generic Mirage Content; never fabricates evidence (`[VERIFY]` flags).
+
+**New shared reference:**
+- `shared/writing-principles.md` — the full content-writing craft, attributed to Grow & Convert. Read before writing any article.
+
+**Wiring:** `content-brief`'s optional-draft step now delegates to `content-writer` (no duplicated logic); registered in `AGENTS.md` + `plugin.json`; VERSION/manifests bumped to 0.4.0; README + changelog updated. Seven skills total.
+
 ## [0.3.0] — AI-visibility checker
 
 Adds GEO *measurement* — an honest, repeatable check of whether AI answer engines actually cite and recommend the brand, trended over time.

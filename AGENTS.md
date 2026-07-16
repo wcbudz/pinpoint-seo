@@ -24,7 +24,8 @@ The skills form a loop. Run them in order for a new program; jump in anywhere fo
 |---|---|---|
 | Find customer pain points from reviews/tickets/calls/communities; voice-of-customer research; "what do my buyers search"; kick off a pain-point program | `pain-point-discovery` | `skills/pain-point-discovery/SKILL.md` |
 | Turn pain points into prioritized BOFU keywords (category, comparison, alternatives, best-of, use-case); rank by intent not volume | `bofu-keyword-mapping` | `skills/bofu-keyword-mapping/SKILL.md` |
-| Write a conversion-first content brief or draft (comparison / alternatives / best-of / category / use-case page); GEO-ready | `content-brief` | `skills/content-brief/SKILL.md` |
+| Plan a conversion-first content brief (comparison / alternatives / best-of / category / use-case page); GEO-ready outline | `content-brief` | `skills/content-brief/SKILL.md` |
+| Write or improve the full article; "write a blog post", "draft content", "rewrite this page to convert", SEO content writing, SERP-driven drafting | `content-writer` | `skills/content-writer/SKILL.md` |
 | Build a prioritized GEO plan; "get cited by AI", "rank in ChatGPT/Perplexity/AI Overviews", GEO topic map, citation outreach, AI SEO strategy | `geo-strategy` | `skills/geo-strategy/SKILL.md` |
 | Check/track AI-answer-engine visibility; "am I showing up in ChatGPT/Perplexity", AI citation tracking, GEO scorecard, share of voice in AI answers | `geo-visibility` | `skills/geo-visibility/SKILL.md` |
 | Measure pages by leads/signups (GSC + GA4); "which pages convert"; "is my SEO driving revenue"; traffic-but-no-conversions | `conversion-tracking` | `skills/conversion-tracking/SKILL.md` |
@@ -35,6 +36,7 @@ The skills form a loop. Run them in order for a new program; jump in anywhere fo
 
 - `shared/pain-point-method.md` — the strategy: pain-point SEO, the six BOFU keyword categories, Business Potential scoring, and measurement-by-conversion. **The heart of the toolkit.**
 - `shared/geo-method.md` — the GEO strategy: the GEO Priorities Pyramid, the GEO Topic Map, grounding, "Mirage Content", citation outreach, and honest topic-level measurement. Read before any GEO work.
+- `shared/writing-principles.md` — the content-writing craft: the 5-step process, SERP analysis, the Detail Principle, Originality Nuggets, product-weaving, CTAs, on-page + meta, and anti-Mirage. Read before writing any article.
 - `shared/preamble.md` — script discovery + Google Search Console / GA4 auth.
 - `shared/business-context.md` — the cached business/ICP/competitor/conversion profile every skill reuses.
 
